@@ -10,3 +10,22 @@
 /.umi-test
 /dist
 /.mfsu
+
+# WebStorm local files (adapted from https://www.toptal.com/developers/gitignore/api/intellij)
+.idea/*.iml
+.idea/modules.xml
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/shelf/
+.idea/**/usage.statistics.xml
+.idea/**/dataSources.local.xml
+.idea/**/caches/
+*.iws
+
+# Local build and linter caches
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
